@@ -1,5 +1,7 @@
 # DDR EXTREME OMNIMIX 1.0
 
+Si deseas donar, puedes brindarme un cafe aca https://ko-fi.com/alberttrujishoo
+
 Aplicacion autocontenida y distribuible que crea **DDR EXTREME OMNIMIX 189**
 (DDR EXTREME JP + 78 canciones de DDRMAX JP y DDRMAX2 JP) usando **solo tus
 propias copias ISO de PlayStation 2**:
