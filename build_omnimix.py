@@ -2118,12 +2118,13 @@ def main():
                 struct.pack_into("<I", elf, o, (w & 0xFFFF0000) | (imm + arr2_delta))
                 arr2_hits += 1
     assert arr2_hits >= 20, arr2_hits
-    # bucles de limpieza de los arrays (antes 0xFC = 252 -> 256 entradas)
+    # bucles de limpieza de los arrays (antes 0xFC = 252 -> 256 entradas;
+    # la cola desenrollada escribe 4 entradas extra tras el bucle)
     for va in (0x11C940, 0x11C9E8):
         o = va_to_off(va)
         w = struct.unpack_from("<I", elf, o)[0]
         assert (w & 0xFFFF) == 0xFC, (hex(va), hex(w))
-        patch_imm16(va, TCB_SLOT_CAP)
+        patch_imm16(va, TCB_SLOT_CAP - 4)
     print(f"TCB aux A/B: {A_OLD:#x}/{B_OLD:#x} -> {A_NEW:#x}/{B_NEW:#x} "
           f"(cap={TCB_SLOT_CAP}, arr2_off={TCB_ARR2_OFF_NEW:#x}, hits={arr2_hits})")
 
@@ -2303,6 +2304,14 @@ def main():
         assert (w0 >> 26) == 0x09 and ((w0 >> 21) & 0x1F) == 0x1D, (hex(va_save), hex(w0))
         struct.pack_into("<III", elf, o, 0x24020001, 0x03E00008, 0x00000000)
     print("savedata desactivada: corrutinas 0x1AD670/0x1ADB00 -> return 1")
+    # 11c) saltar tambien el chequeo de memory card del arranque (0x1BDB80
+    #      estado 1, tras 0x1BDC64): fuerza la rama 0x1BDC7C -> 0x1BDCB0
+    #      (estado 13, arranque normal), evitando el dialogo cyan vacio cuando
+    #      no hay memory card o no esta formateada.
+    o_mc_boot = va_to_off(0x1BDC7C)
+    assert struct.unpack_from("<I", elf, o_mc_boot)[0] == 0x1080000C
+    struct.pack_into("<I", elf, o_mc_boot, 0x1000000C)
+    print("boot memory card dialog desactivado: 0x1BDC7C -> b 0x1bdcb0 (estado 13)")
 
     # 14e) desbloqueo por defecto: se marcan los 44 ids en el bitset de SaveData
     #      (0x2CB450/0x2CB454 = FFFFFFFF/0000FFFF) y en su copia shadow
