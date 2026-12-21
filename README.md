@@ -120,10 +120,9 @@ si simplemente no existe `assets/arcade/`, se omite sin error.
 - Parches de motor, tablas de nombres, reubicaciones de memoria y presentacion
   arcade.
 
-## Novedades y fixes de esta revision final
+## Novedades y fixes de esta version (1.0)
 
-Respecto al `DDR_EXTREME_OMNIMIX_BUILDER` original (build 15), esta revision
-incluye todos estos fixes y cambios:
+Esta revision incluye todos estos fixes y cambios:
 
 1. **Desbloqueo por defecto de todas las canciones base ocultas**: el campo
    `hide`/id de desbloqueo (`+0x18`, 8 bytes) de los 111 registros META base se
@@ -141,26 +140,18 @@ incluye todos estos fixes y cambios:
    `W+0x3CC4`; Challenge/Nonstop volvian a la UI de canciones. Se reubica a
    `W+0x3E00` y se actualizan el escritor del loop y los accesos directos
    (`0x80`/`0x8E`).
-4. **FIX banner de curso vacio en Challenge/Nonstop**: la lista diferida de
-   dibujo (`0x119040`, `0x119550`, `0x119A00`, `0x119DA0`) empaquetaba el
-   slot+1 y las flags `s4` solapando el byte alto del slot, y el lector
-   `0x117D70` truncaba slots >= 0x100 (`0x112 -> 0x12`), usando la textura
-   equivocada. Se mueve `s4` a los bits libres 32..35, se lee el slot+1 de
-   16 bits y `s4` de byte4, y se salta la rama muerta.
-5. **BGM Nonstop/Challenge**: la entrada 38 de `SD.BIN` (sound id `0x126`)
-   pasa a ser el loop `E04T1J8F` nativo de MAX2 (entrada 27 de `SD.BIN`).
-6. **Gestion de slots TCB ampliada y reubicada**: con las 189 canciones los
+4. **Gestion de slots TCB ampliada y reubicada**: con las 189 canciones los
    TCBs de pack571 desbordaban los 260 slots (`0x5265A0`) y pisaban la tabla de
    fuentes; los slots pasan a `0x3F3000` con capacidad 512, las fuentes a
    `0x3FC000` y los bloques auxiliares a `0x3F0000`/`0x3F1010`.
-7. **Colision del TCB de UI 88x72**: su id fijo `0xf4` (244) chocaba con la
+5. **Colision del TCB de UI 88x72**: su id fijo `0xf4` (244) chocaba con la
    etiqueta WITCH DOCTOR; se mueve al id libre `0x1f4` (500).
-8. **Savedata desactivada**: no lee/escribe memory card; sin pantalla de
+6. **Savedata desactivada**: no lee/escribe memory card; sin pantalla de
    guardado y sin records persistentes (comportamiento arcade).
-9. **Presentacion arcade**: sin icono de record/rango por fila, sin barra de
+7. **Presentacion arcade**: sin icono de record/rango por fila, sin barra de
    score/record 1P/2P, sin indicadores de dificultad disponibles, sin texto
    "It's a New Record!", anunciador usando voces por rango de la propia arcade.
-10. **Hoja arcade READY/HERE WE GO/CLEARED/FAILED opcional** mediante los 4
+8. **Hoja arcade READY/HERE WE GO/CLEARED/FAILED opcional** mediante los 4
     PNG descritos arriba; si no se aportan, se conserva la original.
 
 ## Resultado de referencia
