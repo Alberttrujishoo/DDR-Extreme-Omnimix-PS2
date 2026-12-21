@@ -1,5 +1,6 @@
 # DDR EXTREME OMNIMIX 1.0
 
+[English](https://github.com/Alberttrujishoo/DDR-Extreme-Omnimix-PS2/edit/main/README.md)
 If you want to donate, you can buy me a coffee here [https://ko-fi.com/alberttrujishoo](https://ko-fi.com/alberttrujishoo)
 
 Self-contained and distributable application that creates **DDR EXTREME OMNIMIX 189**
