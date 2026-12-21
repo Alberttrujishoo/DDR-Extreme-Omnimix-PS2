@@ -1,0 +1,222 @@
+{
+  "0": {
+    "svag": 329,
+    "score": 0.7675518746303772,
+    "preview_entry": 0
+  },
+  "1": {
+    "svag": 330,
+    "score": 0.880502816723776,
+    "preview_entry": 1
+  },
+  "2": {
+    "svag": 331,
+    "score": 0.7542832502409701,
+    "preview_entry": 2
+  },
+  "3": {
+    "svag": 332,
+    "score": 0.7643871290615522,
+    "preview_entry": 3
+  },
+  "4": {
+    "svag": 333,
+    "score": 0.7430901857839746,
+    "preview_entry": 4
+  },
+  "5": {
+    "svag": 334,
+    "score": 0.8442993868190434,
+    "preview_entry": 5
+  },
+  "6": {
+    "svag": 335,
+    "score": 0.8861521881445475,
+    "preview_entry": 6
+  },
+  "7": {
+    "svag": 337,
+    "score": 0.9439940322361048,
+    "preview_entry": 7
+  },
+  "8": {
+    "svag": 338,
+    "score": 0.8322246015992164,
+    "preview_entry": 8
+  },
+  "9": {
+    "svag": 339,
+    "score": 0.7489122987353601,
+    "preview_entry": 9
+  },
+  "10": {
+    "svag": 340,
+    "score": 0.9137207904038597,
+    "preview_entry": 10
+  },
+  "11": {
+    "svag": 341,
+    "score": 0.798944095048943,
+    "preview_entry": 11
+  },
+  "12": {
+    "svag": 342,
+    "score": 0.8612144935039182,
+    "preview_entry": 12
+  },
+  "13": {
+    "svag": 343,
+    "score": 0.8155711857787147,
+    "preview_entry": 13
+  },
+  "14": {
+    "svag": 345,
+    "score": 0.8074234456281327,
+    "preview_entry": 14
+  },
+  "15": {
+    "svag": 346,
+    "score": 0.9055657895337833,
+    "preview_entry": 15
+  },
+  "16": {
+    "svag": 347,
+    "score": 0.8541804781240369,
+    "preview_entry": 16
+  },
+  "17": {
+    "svag": 348,
+    "score": 0.8494965922031461,
+    "preview_entry": 17
+  },
+  "18": {
+    "svag": 349,
+    "score": 0.8637043307282617,
+    "preview_entry": 18
+  },
+  "19": {
+    "svag": 377,
+    "score": 0.9181446486902287,
+    "preview_entry": 19
+  },
+  "20": {
+    "svag": 350,
+    "score": 0.8015656914593113,
+    "preview_entry": 20
+  },
+  "21": {
+    "svag": 351,
+    "score": 0.782544274888755,
+    "preview_entry": 21
+  },
+  "22": {
+    "svag": 353,
+    "score": 0.8847274123900788,
+    "preview_entry": 22
+  },
+  "23": {
+    "svag": 354,
+    "score": 0.7501885670296813,
+    "preview_entry": 23
+  },
+  "24": {
+    "svag": 355,
+    "score": 0.6621041662681358,
+    "preview_entry": 24
+  },
+  "25": {
+    "svag": 356,
+    "score": 0.9224848024220071,
+    "preview_entry": 25
+  },
+  "26": {
+    "svag": 357,
+    "score": 0.8166663160627688,
+    "preview_entry": 72
+  },
+  "27": {
+    "svag": 358,
+    "score": 0.907339874091516,
+    "preview_entry": 26
+  },
+  "28": {
+    "svag": 359,
+    "score": 0.8824120589742129,
+    "preview_entry": 28
+  },
+  "29": {
+    "svag": 361,
+    "score": 0.8847096551474174,
+    "preview_entry": 29
+  },
+  "30": {
+    "svag": 362,
+    "score": 0.7231333404873271,
+    "preview_entry": 30
+  },
+  "31": {
+    "svag": 363,
+    "score": 0.8932237076200626,
+    "preview_entry": 27
+  },
+  "32": {
+    "svag": 364,
+    "score": 0.8882465541791149,
+    "preview_entry": 31
+  },
+  "33": {
+    "svag": 365,
+    "score": 0.8837941612963707,
+    "preview_entry": 32
+  },
+  "34": {
+    "svag": 378,
+    "score": 0.9440705143845349,
+    "preview_entry": 33
+  },
+  "35": {
+    "svag": 366,
+    "score": 0.7825109875934815,
+    "preview_entry": 34
+  },
+  "36": {
+    "svag": 367,
+    "score": 0.9122555977656879,
+    "preview_entry": 35
+  },
+  "37": {
+    "svag": 369,
+    "score": 0.9287848089200655,
+    "preview_entry": 36
+  },
+  "38": {
+    "svag": 370,
+    "score": 0.8714841407842788,
+    "preview_entry": 38
+  },
+  "39": {
+    "svag": 371,
+    "score": 0.8861021954485219,
+    "preview_entry": 37
+  },
+  "40": {
+    "svag": 372,
+    "score": 0.8713880854920275,
+    "preview_entry": 39
+  },
+  "41": {
+    "svag": 373,
+    "score": 0.852327767649217,
+    "preview_entry": 40
+  },
+  "42": {
+    "svag": 374,
+    "score": 0.7512950576783783,
+    "preview_entry": 41
+  },
+  "43": {
+    "svag": 375,
+    "score": 0.8681808894876083,
+    "preview_entry": 42
+  }
+}

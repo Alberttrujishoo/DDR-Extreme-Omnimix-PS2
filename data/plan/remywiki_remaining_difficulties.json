@@ -1,0 +1,71 @@
+{
+  "scale": "DDRMAX2 / DDR EXTREME (1-10)",
+  "source": "https://remywiki.com",
+  "note": "Valores tomados de la fila DDRMAX2 y/o DanceDanceRevolution EXTREME->SuperNOVA2 de cada pagina de RemyWiki. Beginner/Challenge no existentes se dejan en 0.",
+  "songs": {
+    "DIVE(more deep & deeper style)": {
+      "remywiki_page": "DIVE(more_deep_%26_deeper_style)",
+      "single": {"beginner": 1, "light": 3, "standard": 5, "heavy": 7, "challenge": 0},
+      "double": {"beginner": 0, "light": 2, "standard": 5, "heavy": 6, "challenge": 0},
+      "notes": "DDRMAX2: 3/5/7 y 2/5/6; EXTREME anade Beginner 1."
+    },
+    "Do It Right": {
+      "remywiki_page": "Do_It_Right",
+      "single": {"beginner": 1, "light": 4, "standard": 5, "heavy": 7, "challenge": 0},
+      "double": {"beginner": 0, "light": 4, "standard": 5, "heavy": 8, "challenge": 0},
+      "notes": "DDRMAX2 y EXTREME: 4/5/7 y 4/5/8; Beginner 1."
+    },
+    "Groove": {
+      "remywiki_page": "Groove",
+      "single": {"beginner": 1, "light": 4, "standard": 6, "heavy": 8, "challenge": 0},
+      "double": {"beginner": 0, "light": 3, "standard": 6, "heavy": 8, "challenge": 0},
+      "notes": "DDRMAX2 y EXTREME: 4/6/8 y 3/6/8; Beginner 1."
+    },
+    "Groove 2001": {
+      "remywiki_page": "Groove_2001",
+      "single": {"beginner": 1, "light": 4, "standard": 6, "heavy": 7, "challenge": 0},
+      "double": {"beginner": 0, "light": 4, "standard": 6, "heavy": 7, "challenge": 0},
+      "notes": "DDRMAX2: 4/6/7 y 4/6/7; EXTREME baja Beginner de 2 a 1."
+    },
+    "Let the beat hit em!(CLASSIC R&B STYLE)": {
+      "remywiki_page": "Let_the_beat_hit_em!(CLASSIC_R%26B_STYLE)",
+      "single": {"beginner": 1, "light": 3, "standard": 5, "heavy": 6, "challenge": 0},
+      "double": {"beginner": 0, "light": 3, "standard": 5, "heavy": 6, "challenge": 0},
+      "notes": "DDRMAX2 y EXTREME: 3/5/6 y 3/5/6; Beginner 1."
+    },
+    "Look To The Sky": {
+      "remywiki_page": "Look_To_The_Sky",
+      "single": {"beginner": 1, "light": 3, "standard": 5, "heavy": 7, "challenge": 0},
+      "double": {"beginner": 0, "light": 2, "standard": 5, "heavy": 7, "challenge": 0},
+      "notes": "DDRMAX2: 3/5/7 y 2/5/7; EXTREME anade Beginner 1 (marcado como bajado desde 3 de EuroMIX2)."
+    },
+    "Midnite Blaze": {
+      "remywiki_page": "Midnite_Blaze",
+      "single": {"beginner": 1, "light": 4, "standard": 5, "heavy": 8, "challenge": 0},
+      "double": {"beginner": 0, "light": 4, "standard": 5, "heavy": 8, "challenge": 0},
+      "notes": "DDRMAX2 y EXTREME: 4/5/8 y 4/5/8; Beginner 1."
+    },
+    "ON THE JAZZ": {
+      "remywiki_page": "ON_THE_JAZZ",
+      "single": {"beginner": 1, "light": 2, "standard": 5, "heavy": 7, "challenge": 0},
+      "double": {"beginner": 0, "light": 3, "standard": 5, "heavy": 7, "challenge": 0},
+      "notes": "DDRMAX2 y EXTREME: 2/5/7 y 3/5/7; Beginner 1."
+    },
+    "Share My Love": {
+      "remywiki_page": "Share_My_Love",
+      "single": {"beginner": 1, "light": 3, "standard": 5, "heavy": 7, "challenge": 0},
+      "double": {"beginner": 0, "light": 3, "standard": 4, "heavy": 5, "challenge": 0},
+      "notes": "DDRMAX2 y EXTREME: 3/5/7 y 3/4/5; Beginner 1."
+    },
+    "FLASH IN THE NIGHT": {
+      "remywiki_page": "FLASH_IN_THE_NIGHT",
+      "single": {"beginner": 0, "light": 0, "standard": 0, "heavy": 0, "challenge": 0},
+      "double": {"beginner": 0, "light": 0, "standard": 0, "heavy": 0, "challenge": 0},
+      "notecounts": {
+        "single": {"basic": [130, 4], "difficult": [178, 10], "expert": [413, 12]},
+        "double": {"basic": [120, 0], "difficult": [201, 2], "expert": [355, 16]}
+      },
+      "notes": "RemyWiki indica explicitamente que no hay difficulty ratings disponibles para DDRMAX ni DDRMAX CS JP (N/A en todas las dificultades). No tiene Beginner ni Challenge. Se dejan en 0/N/A."
+    }
+  }
+}

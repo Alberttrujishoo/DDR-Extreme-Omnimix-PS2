@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.iso
+*.iso.part
+*.build-info.json
+assets/arcade/*.png
+assets/arcade/PNG/

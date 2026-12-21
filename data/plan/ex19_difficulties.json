@@ -1,0 +1,392 @@
+{
+  "CANDY [max]": {
+    "title": "CANDY笘�",
+    "single": {
+      "beginner": 2,
+      "light": 4,
+      "standard": 5,
+      "heavy": 8
+    },
+    "double": {
+      "light": 4,
+      "standard": 6,
+      "heavy": 9
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\CANDY [max]\\CANDY.sm"
+  },
+  "COW GIRL": {
+    "title": "COW GIRL",
+    "single": {
+      "beginner": 1,
+      "light": 3,
+      "standard": 5,
+      "heavy": 8
+    },
+    "double": {
+      "light": 3,
+      "standard": 4,
+      "heavy": 7
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\COW GIRL\\COW GIRL.sm"
+  },
+  "DO YOU REMEMBER ME": {
+    "title": "DO YOU REMEMBER ME",
+    "single": {
+      "beginner": 1,
+      "light": 2,
+      "standard": 5,
+      "heavy": 8
+    },
+    "double": {
+      "light": 2,
+      "standard": 5,
+      "heavy": 9
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\DO YOU REMEMBER ME\\DO YOU REMEMBER ME.sm"
+  },
+  "FANTASY [max]": {
+    "title": "FANTASY",
+    "single": {
+      "beginner": 1,
+      "light": 3,
+      "standard": 5,
+      "heavy": 9
+    },
+    "double": {
+      "light": 1,
+      "standard": 6,
+      "heavy": 9
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\FANTASY [max]\\FANTASY.sm"
+  },
+  "FRECKLES-SOBAKASU (KCP Re-Edit)": {
+    "title": "縺昴�ｰ縺九☆",
+    "single": {
+      "beginner": 1,
+      "light": 3,
+      "standard": 5,
+      "heavy": 7
+    },
+    "double": {
+      "light": 4,
+      "standard": 5,
+      "heavy": 8
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\FRECKLES-SOBAKASU (KCP Re-Edit)\\FRECKLES-SOBAKASU (KCP Re-Edit).sm"
+  },
+  "Firefly": {
+    "title": "Firefly",
+    "single": {
+      "beginner": 1,
+      "light": 1,
+      "standard": 5,
+      "heavy": 7
+    },
+    "double": {
+      "light": 2,
+      "standard": 5,
+      "heavy": 8
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\Firefly\\Firefly.sm"
+  },
+  "HIGHS OFF U (Scorccio XY Mix)": {
+    "title": "HIGHS OFF U",
+    "single": {
+      "beginner": 1,
+      "light": 1,
+      "standard": 5,
+      "heavy": 7
+    },
+    "double": {
+      "light": 2,
+      "standard": 5,
+      "heavy": 8
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\HIGHS OFF U (Scorccio XY Mix)\\HIGHS OFF U (Scorccio XY Mix).sm"
+  },
+  "I'M IN THE MOOD FOR DANCING": {
+    "title": "I'M IN THE MOOD FOR DANCING",
+    "single": {
+      "beginner": 1,
+      "light": 3,
+      "standard": 5,
+      "heavy": 8
+    },
+    "double": {
+      "light": 3,
+      "standard": 4,
+      "heavy": 7
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\I'M IN THE MOOD FOR DANCING\\I'M IN THE MOOD FOR DANCING.sm"
+  },
+  "LET'S GROOVE": {
+    "title": "LET'S GROOVE",
+    "single": {
+      "beginner": 1,
+      "light": 2,
+      "standard": 5,
+      "heavy": 6
+    },
+    "double": {
+      "light": 3,
+      "standard": 4,
+      "heavy": 7
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\LET'S GROOVE\\LET'S GROOVE.sm"
+  },
+  "LOVIN' YOU (ROB SEARLE CLUB MIX)": {
+    "title": "LOVIN' YOU",
+    "single": {
+      "beginner": 1,
+      "light": 2,
+      "standard": 6,
+      "heavy": 8
+    },
+    "double": {
+      "light": 3,
+      "standard": 5,
+      "heavy": 8
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\LOVIN' YOU (ROB SEARLE CLUB MIX)\\LOVIN' YOU (ROB SEARLE CLUB MIX).sm"
+  },
+  "MAX 300": {
+    "title": "MAX 300",
+    "single": {
+      "beginner": 3,
+      "light": 6,
+      "standard": 8,
+      "heavy": 10
+    },
+    "double": {
+      "light": 6,
+      "standard": 8,
+      "heavy": 10
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\MAX 300\\MAX 300.sm"
+  },
+  "MIRACLE": {
+    "title": "MIRACLE",
+    "single": {
+      "beginner": 1,
+      "light": 2,
+      "standard": 5,
+      "heavy": 7
+    },
+    "double": {
+      "light": 2,
+      "standard": 5,
+      "heavy": 8
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\MIRACLE\\MIRACLE.sm"
+  },
+  "MY SWEET DARLIN'": {
+    "title": "MY SWEET DARLIN'",
+    "single": {
+      "beginner": 1,
+      "light": 3,
+      "standard": 4,
+      "heavy": 8
+    },
+    "double": {
+      "light": 4,
+      "standard": 5,
+      "heavy": 8
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\MY SWEET DARLIN'\\MY SWEET DARLIN'.sm"
+  },
+  "NORI NORI NORI": {
+    "title": "NORI NORI NORI",
+    "single": {
+      "beginner": 1,
+      "light": 3,
+      "standard": 5,
+      "heavy": 7
+    },
+    "double": {
+      "light": 3,
+      "standard": 5,
+      "heavy": 8
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\NORI NORI NORI\\NORI NORI NORI.sm"
+  },
+  "ORDINARY WORLD": {
+    "title": "ORDINARY WORLD",
+    "single": {
+      "beginner": 1,
+      "light": 1,
+      "standard": 4,
+      "heavy": 7
+    },
+    "double": {
+      "light": 4,
+      "standard": 5,
+      "heavy": 7
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\ORDINARY WORLD\\ORDINARY WORLD.sm"
+  },
+  "SO DEEP (PERFECT SPHERE REMIX)": {
+    "title": "SO DEEP",
+    "single": {
+      "beginner": 1,
+      "light": 3,
+      "standard": 5,
+      "heavy": 9
+    },
+    "double": {
+      "light": 2,
+      "standard": 6,
+      "heavy": 9
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\SO DEEP (PERFECT SPHERE REMIX)\\SO DEEP (PERFECT SPHERE REMIX).sm"
+  },
+  "SOMEWHERE OVER THE RAINBOW": {
+    "title": "SOMEWHERE OVER THE RAINBOW",
+    "single": {
+      "beginner": 1,
+      "light": 3,
+      "standard": 5,
+      "heavy": 7
+    },
+    "double": {
+      "light": 3,
+      "standard": 5,
+      "heavy": 7
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\SOMEWHERE OVER THE RAINBOW\\SOMEWHERE OVER THE RAINBOW.sm"
+  },
+  "TELEPHONE OPERATOR (Club MIX)": {
+    "title": "TELEPHONE OPERATOR",
+    "single": {
+      "beginner": 1,
+      "light": 3,
+      "standard": 5,
+      "heavy": 7
+    },
+    "double": {
+      "light": 3,
+      "standard": 5,
+      "heavy": 7
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\TELEPHONE OPERATOR (Club MIX)\\TELEPHONE OPERATOR (Club MIX).sm"
+  },
+  "TWILIGHT ZONE (R-C Extended Club MIX)": {
+    "title": "TWILIGHT ZONE",
+    "single": {
+      "beginner": 1,
+      "light": 3,
+      "standard": 5,
+      "heavy": 9
+    },
+    "double": {
+      "light": 3,
+      "standard": 5,
+      "heavy": 8
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\TWILIGHT ZONE (R-C Extended Club MIX)\\TWILIGHT ZONE (R-C Extended Club MIX).sm"
+  },
+  "The Centre Of The Heart (STONEBRIDGE CLUB MIX)": {
+    "title": "The Centre Of The Heart",
+    "single": {
+      "beginner": 1,
+      "light": 2,
+      "standard": 5,
+      "heavy": 7
+    },
+    "double": {
+      "light": 2,
+      "standard": 5,
+      "heavy": 7
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\The Centre Of The Heart (STONEBRIDGE CLUB MIX)\\The Centre Of The Heart (STONEBRIDGE CLUB MIX).sm"
+  },
+  "WITCH DOCTOR (GIANTS TOONS VERSION)": {
+    "title": "WITCH DOCTOR",
+    "single": {
+      "beginner": 1,
+      "light": 3,
+      "standard": 4,
+      "heavy": 8
+    },
+    "double": {
+      "light": 2,
+      "standard": 6,
+      "heavy": 8
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\WITCH DOCTOR (GIANTS TOONS VERSION)\\WITCH DOCTOR (GIANTS TOONS VERSION).sm"
+  },
+  "WWW.BLONDE GIRL (MOMO MIX)": {
+    "title": "WWW.BLONDE GIRL",
+    "single": {
+      "beginner": 1,
+      "light": 1,
+      "standard": 4,
+      "heavy": 7
+    },
+    "double": {
+      "light": 2,
+      "standard": 4,
+      "heavy": 7
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\WWW.BLONDE GIRL (MOMO MIX)\\WWW.BLONDE GIRL (MOMO MIX).sm"
+  },
+  "YOZORA NO MUKO": {
+    "title": "螟懃ｩｺ繝弱Β繧ｳ繧ｦ",
+    "single": {
+      "beginner": 1,
+      "light": 2,
+      "standard": 5,
+      "heavy": 8
+    },
+    "double": {
+      "light": 2,
+      "standard": 4,
+      "heavy": 9
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\YOZORA NO MUKO\\YOZORA NO MUKO.sm"
+  },
+  "exotic ethnic": {
+    "title": "exotic ethnic",
+    "single": {
+      "beginner": 2,
+      "light": 4,
+      "standard": 5,
+      "heavy": 9
+    },
+    "double": {
+      "light": 4,
+      "standard": 6,
+      "heavy": 9
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\exotic ethnic\\exotic ethnic.sm"
+  },
+  "true... (radio edit)": {
+    "title": "true...",
+    "single": {
+      "beginner": 1,
+      "light": 2,
+      "standard": 5,
+      "heavy": 7
+    },
+    "double": {
+      "light": 3,
+      "standard": 5,
+      "heavy": 7
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\true... (radio edit)\\true... (radio edit).sm"
+  },
+  "true... (trance sunrise mix)": {
+    "title": "true...",
+    "single": {
+      "beginner": 1,
+      "light": 3,
+      "standard": 5,
+      "heavy": 8
+    },
+    "double": {
+      "light": 3,
+      "standard": 6,
+      "heavy": 8
+    },
+    "file": "D:\\Juegos\\beware_stepmania_extreme_r3_beta1\\Songs\\ex19\\true... (trance sunrise mix)\\true... (Trance Sunrise Mix).sm"
+  }
+}
