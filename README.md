@@ -1,4 +1,4 @@
-# DDR EXTREME OMNIMIX 189 - Creador de ISO (revision final)
+# DDR EXTREME OMNIMIX 1.0
 
 Aplicacion autocontenida y distribuible que crea **DDR EXTREME OMNIMIX 189**
 (DDR EXTREME JP + 78 canciones de DDRMAX JP y DDRMAX2 JP) usando **solo tus
