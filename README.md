@@ -1,4 +1,4 @@
-# DDR EXTREME OMNIMIX 1.0
+# DDR EXTREME OMNIMIX 1.0 FOR PS2
 
 [English](https://github.com/Alberttrujishoo/DDR-Extreme-Omnimix-PS2/edit/main/README.md)
 [Spanish](https://github.com/Alberttrujishoo/DDR-Extreme-Omnimix-PS2/edit/main/README_es.md)
