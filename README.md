@@ -4,11 +4,12 @@ Si deseas donar, puedes brindarme un cafe aca https://ko-fi.com/alberttrujishoo
 
 Aplicacion autocontenida y distribuible que crea **DDR EXTREME OMNIMIX 189**
 (DDR EXTREME JP + 78 canciones de DDRMAX JP y DDRMAX2 JP) usando **solo tus
-propias copias ISO de PlayStation 2**:
+propias copias ISO de PlayStation 2**. Esta app solo incluye canciones que aparezcan
+en Dance Dance Revolution Extreme Arcade.
 
-- `SLPM_653.58` - DDR EXTREME JP (111 canciones)
-- `SLPM_621.54` - DDRMAX JP (44 canciones)
-- `SLPM_652.77` - DDRMAX2 JP (74 canciones)
+- `SLPM_653.58` - DDR EXTREME JP 
+- `SLPM_621.54` - DDRMAX JP 
+- `SLPM_652.77` - DDRMAX2 JP
 
 ## Importante (contenido y legalidad)
 
