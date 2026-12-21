@@ -212,4 +212,9 @@ location in other releases (DDRMAX USA, DDRMAX2 USA, Dancing Stage MegaMix,
 Dancing Stage Fever, and DDR Party Collection) is documented separately in
 `CANCIONES_FALTANTES_DDR_EXTREME.txt` of the research project and is not
 part of this build.
+
+Full transparency: This project was built with the help of AI. 
+I’m not a coder, just a guy who used to dream about something 
+like this while playing DDR with his friends 20 years ago.
+
 # DDR-Extreme-Omnimix-PS2
