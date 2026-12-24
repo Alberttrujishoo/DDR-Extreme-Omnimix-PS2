@@ -159,6 +159,18 @@ Esta revision incluye todos estos fixes y cambios:
    "It's a New Record!", anunciador usando voces por rango de la propia arcade.
 8. **Hoja arcade READY/HERE WE GO/CLEARED/FAILED opcional** mediante los 4
     PNG descritos arriba; si no se aportan, se conserva la original.
+9. **FIX videos de fondo (Cow Girl / Telephone Operator / Dive)**:
+    - cache de videos ampliado de 6 a **10 slots** (descriptores 6..9 en
+      `manager+0x4C..+0x7B`; campos del manager desplazados `+0x30` y reserva
+      `0x6000D0`; buffers extra en `0x1660000`, `0x1760000`, `0x1CF0000` y
+      `0x1DE0000`; 4 stubs en PH1 `0x6DF000..0x6DF33F`);
+    - timeline de prefetch lineal: se anula la expansion de bucles `0x55` en
+      `0x12F218` (los scripts MAX portados la disparaban y descuadraban los
+      contadores de slots; Cow Girl 55->23 entradas, Dive 91->43), de modo
+      que Dive (14 videos unicos) reutiliza slots y termina sin congelarse;
+    - `STUB_INIT` conserva `v0=0x6000D0` y `STUB_BUF2` usa `sll v1,a0,0x14`
+      (corrige el crash de VIF1/TLB al leer `buffer+0xC` como FrameInfo);
+    - `0x1ACBBC` (limite de la tabla de saltos del FSM) se deja en 6.
 
 ## Resultado de referencia
 
@@ -166,7 +178,7 @@ Con las ISOs JP originales de referencia (`SLPM_653.58`, `SLPM_621.54`,
 `SLPM_652.77`) y **sin PNGs opcionales**:
 
 - Tamano: **1.694.154.752 bytes** (827.224 sectores, 1.578 GiB)
-- SHA-256: `17E79243BD01E1E75C2D66010AAC5F3D35C2FD79991752360EE85E2679C85CC0`
+- SHA-256: `4129996EB69041988C2339D87142C83BF76158068955121FFA1E38783B80EC45`
 
 Si aportas los PNG opcionales de la hoja arcade, el tamano es el mismo pero
 cambia el SHA-256 (solo en la hoja READY). El hash tambien puede variar si tus

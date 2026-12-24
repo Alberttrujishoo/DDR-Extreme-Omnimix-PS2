@@ -159,6 +159,18 @@ This revision includes all of these fixes and changes:
    "It's a New Record!" text, announcer using rank voices from the arcade itself.
 8. **Optional READY/HERE WE GO/CLEARED/FAILED arcade sheet** using the 4
     PNGs described above; if not provided, the original is kept.
+9. **Background video cache FIX (Cow Girl / Telephone Operator / Dive)**:
+    - Video cache expanded from 6 to **10 slots** (descriptors 6..9 at
+      `manager+0x4C..+0x7B`; manager fields shifted `+0x30` and reservation
+      `0x6000D0`; extra buffers at `0x1660000`, `0x1760000`, `0x1CF0000`,
+      `0x1DE0000`; 4 stubs in PH1 `0x6DF000..0x6DF33F`);
+    - Linear prefetch timeline: the `0x55` loop expansion is disabled at
+      `0x12F218` (ported MAX scripts triggered it and desynced slot counters;
+      Cow Girl 55->23 entries, Dive 91->43), so Dive (14 unique videos) reuses
+      slots and finishes without freezing;
+    - `STUB_INIT` preserves `v0=0x6000D0` and `STUB_BUF2` uses `sll v1,a0,0x14`
+      (fixes the VIF1/TLB crash when `buffer+0xC` was read as FrameInfo);
+    - `0x1ACBBC` (FSM jump-table bound) is kept at 6.
 
 ## Reference result
 
@@ -166,7 +178,7 @@ With the original reference JP ISOs (`SLPM_653.58`, `SLPM_621.54`,
 `SLPM_652.77`) and **without optional PNGs**:
 
 - Size: **1,694,154,752 bytes** (827,224 sectors, 1.578 GiB)
-- SHA-256: `17E79243BD01E1E75C2D66010AAC5F3D35C2FD79991752360EE85E2679C85CC0`
+- SHA-256: `4129996EB69041988C2339D87142C83BF76158068955121FFA1E38783B80EC45`
 
 If you provide the optional arcade sheet PNGs, the size is the same but
 the SHA-256 changes (only on the READY sheet). The hash may also vary if your
