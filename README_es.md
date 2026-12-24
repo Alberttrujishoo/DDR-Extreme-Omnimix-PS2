@@ -171,6 +171,18 @@ Esta revision incluye todos estos fixes y cambios:
     - `STUB_INIT` conserva `v0=0x6000D0` y `STUB_BUF2` usa `sll v1,a0,0x14`
       (corrige el crash de VIF1/TLB al leer `buffer+0xC` como FrameInfo);
     - `0x1ACBBC` (limite de la tabla de saltos del FSM) se deja en 6.
+10. **FIX cuelgue de Telephone Operator (espera de IDEC en `0x114950`)**:
+    - PCSX2 1e4f91a (anterior al commit `3ca4302b`) deja el decodificador IPU
+      atascado cuando el slice termina con un MBA stray antes del start code y
+      el DMA de salida ya termino; la cancion quedaba congelada esperando
+      `IPU_CTRL.BUSY` en `0x103AC8`;
+    - el driver de video (`0x114740`) pasa a esperar con timeout en un stub
+      nuevo en PH1 `0x6DF400` (`0x114950: jal 0x6DF400`): si el IDEC legitimo
+      no termina en `0x40000` iteraciones (~4 ms), escribe `IPU_CMD=0x40000020`
+      (FDEC skip 32, el mismo comando del camino normal) y espera su fin;
+    - en hardware el IDEC termina en <1 ms y nunca entra al timeout. Con esto
+      Telephone Operator completa hasta Results en PCSX2 1e4f91a, con fondos
+      animados, y Cow Girl / Dive / GRADUATION siguen completando sin regresion.
 
 ## Resultado de referencia
 
@@ -178,7 +190,7 @@ Con las ISOs JP originales de referencia (`SLPM_653.58`, `SLPM_621.54`,
 `SLPM_652.77`) y **sin PNGs opcionales**:
 
 - Tamano: **1.694.154.752 bytes** (827.224 sectores, 1.578 GiB)
-- SHA-256: `4129996EB69041988C2339D87142C83BF76158068955121FFA1E38783B80EC45`
+- SHA-256: `B64FD0F8FF4C6B78CB0BF3E41107F2D563C043FB84CA9FC3C5498A14F494D9DC`
 
 Si aportas los PNG opcionales de la hoja arcade, el tamano es el mismo pero
 cambia el SHA-256 (solo en la hoja READY). El hash tambien puede variar si tus
